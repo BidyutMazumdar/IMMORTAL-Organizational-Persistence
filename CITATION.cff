@@ -1,0 +1,128 @@
+
+cff-version: 1.2.0
+
+message: >-
+  If you use, cite, reference, evaluate, assess, or identify the
+  IMMORTAL™ commercial software portfolio, please cite the versioned
+  software release using the citation information provided in this file.
+
+  IMMORTAL™ is proprietary commercial software intellectual property.
+  Citation, repository access, publication metadata, and software
+  identification do not grant an open-source licence, research licence,
+  redistribution permission, modification rights, sublicensing rights,
+  or commercial-use authorisation.
+
+  Any authorised commercial use requires a separate written commercial
+  licence agreement executed by the rights holder or an expressly
+  authorised representative.
+
+type: software
+
+title: >-
+  IMMORTAL™ — Consolidated Commercial IP Software Portfolio:
+  Structural Persistence Evaluation and Contract-Parameterized
+  Licensing & Royalty Toolkit
+
+abstract: >-
+  IMMORTAL™ is a proprietary commercial software intellectual-property
+  portfolio comprising structural persistence evaluation software
+  and a contract-parameterized licensing and royalty calculation
+  toolkit.
+
+  The consolidated V1.x commercial software release family comprises
+  three independently packaged and versioned releases: V1.0.0,
+  V1.1.0, and V1.1.1.
+
+  The documented software capabilities include structured-input
+  evaluation, ordered batch processing, hardened single-row JSON
+  input validation, parameter-based royalty calculations, command-line
+  processing, technical specifications, verification materials,
+  release provenance documentation, file inventories, and SHA-256
+  integrity records.
+
+  V1.0.0 establishes the foundational structural persistence
+  evaluation and royalty calculation capabilities. V1.1.0 extends
+  the evaluation functionality with ordered batch processing.
+  V1.1.1 introduces stricter single-row JSON input validation and
+  associated verification materials.
+
+  The documented implementation targets Python 3.10 or later and
+  uses the Python standard library for the specified runtime
+  functionality.
+
+  This repository provides public portfolio documentation,
+  citation metadata, version information, and release provenance.
+  Official software distribution archives and their associated
+  integrity information are maintained through the corresponding
+  Zenodo record.
+
+  IMMORTAL™ is a proprietary commercial software IP portfolio.
+  It is not an open-source project, research paper, academic research
+  framework, or hosted software service.
+
+  The software's royalty calculation functionality performs
+  parameter-based computation and does not independently establish
+  contractual entitlement, verify commercial revenue, interpret
+  legal agreements, calculate applicable taxes, or replace
+  professional legal, accounting, or contractual review.
+
+  All proprietary rights are reserved to the extent lawfully owned
+  or controlled by the rights holder. Third-party materials remain
+  subject to their respective ownership, licences, permissions,
+  and applicable contractual conditions.
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+
+version: 1.1.1
+
+date-released: "2026-12-15"
+
+doi: "10.5281/zenodo.25233773"
+
+url: "https://zenodo.org/records/25233773"
+
+repository-code: >-
+  https://github.com/BidyutMazumdar/IMMORTAL-Organizational-Persistence
+
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25233773"
+    description: >-
+      Version-specific DOI for the consolidated IMMORTAL™ V1.1.1
+      proprietary commercial software release.
+
+  - type: doi
+    value: "10.5281/zenodo.25233772"
+    description: >-
+      Concept DOI identifying the IMMORTAL™ commercial software
+      release family across its published versions.
+
+keywords:
+  - IMMORTAL
+  - Proprietary Commercial Software
+  - Commercial Software Intellectual Property
+  - Commercial IP Licensing
+  - All Rights Reserved
+  - Organizational Persistence
+  - Structural Persistence Evaluation
+  - Governance Resilience
+  - Systemic Continuity
+  - Contract-Parameterized Computation
+  - Royalty Calculation
+  - Software Licensing
+  - Ordered Batch Evaluation
+  - JSON Input Validation
+  - Python Software
+  - Enterprise Software
+  - Software Provenance
+  - Software Integrity
+  - SHA-256 Verification
+  - Version-Controlled Software Portfolio
+  - Commercial IP Portfolio
+
+contact:
+  - name: Bidyut Mazumdar
+    orcid: "https://orcid.org/0009-0007-5615-3558"
